@@ -1,0 +1,12 @@
+{
+  "name": "SMS Pro Gateway Dashboard",
+  "description": "A high-performance, professional SMS Gateway management panel with real-time statistics, device monitoring, and API integration capabilities.",
+  "technologies": ["React", "Tailwind CSS", "Lucide React", "Recharts"],
+  "features": [
+    "Modern Dashboard with Analytics",
+    "Real-time SMS status tracking",
+    "Device management for Android gateways",
+    "Responsive mobile-first design",
+    "Mock API integration panel"
+  ]
+}
